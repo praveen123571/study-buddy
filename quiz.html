@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Study Buddy Quiz</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>📘 Study Buddy</h1>
+    <h2>Select a Subject</h2>
+
+    <div class="subjects">
+      <button onclick="selectSubject('math')"><i class="fas fa-calculator"></i> Math</button>
+      <button onclick="selectSubject('science')"><i class="fas fa-flask"></i> Science</button>
+      <button onclick="selectSubject('computers')"><i class="fas fa-laptop-code"></i> Computers</button>
+    </div>
+
+    <div id="quiz" class="quiz-box hidden">
+      <div id="progress-container">
+        <div id="progress-bar"></div>
+      </div>
+
+      <p id="question" class="question"></p>
+      <div id="options" class="options"></div>
+    </div>
+
+    <a class="back-link" href="index.html"><i class="fas fa-arrow-left"></i> Back to Home</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
